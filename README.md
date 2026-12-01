@@ -12,13 +12,6 @@
   <a href="#experience"><img src="https://img.shields.io/badge/Experience-View-12304E?style=for-the-badge" alt="Experience"></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Data%20%26%20ML-12304E?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PyTorch-Deep%20Learning-0B5F75?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/SQL-Data%20Pipelines-118D97?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/RAG-Applied%20AI-12304E?style=flat-square" alt="Retrieval-augmented generation">
-</p>
-
 ---
 
 ## About me
@@ -78,17 +71,14 @@ Analyzed Liverpool FC ticket usage and forwarding patterns, compared forecasting
 </tr>
 </table>
 
-## Toolkit
+## Skills
 
-| Area | Tools and methods |
-| :--- | :--- |
-| **Programming & analysis** | Python (pandas, NumPy, SciPy) · SQL · R · SAS |
-| **Machine learning & experimentation** | scikit-learn · XGBoost · PyTorch · TensorFlow/Keras · A/B testing · NetworkX |
-| **Applied AI & NLP** | LLMs · RAG · LlamaIndex · ChromaDB · FAISS · spaCy |
-| **Computer vision & OCR** | OpenCV · Tesseract · PaddleOCR |
-| **Data engineering & platforms** | ETL pipelines · APIs · Web scraping · Snowflake · PostgreSQL · PySpark · Azure |
-| **Visualization & applications** | Tableau · Power BI · Excel · Matplotlib · Streamlit · Gradio · React |
-| **Development tools** | Git/GitHub · Shell · MLflow · DVC |
+- Python, SQL & statistical analysis
+- Machine learning & deep learning
+- Applied AI & natural language processing
+- Computer vision
+- Experimentation & model evaluation
+- Data engineering & visualization
 
 **More projects:** [SmartChurn](https://github.com/Thizisfranklin/SmartChurn) · [DiabetesWatch](https://github.com/Thizisfranklin/DiabetesWatch) · [HousePrice Evaluator](https://github.com/Thizisfranklin/HousePrice-Evaluator) · [FarmGuard](https://github.com/Thizisfranklin/FarmGuard--Mushroom--Safety-Classifier)
 
