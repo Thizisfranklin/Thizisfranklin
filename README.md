@@ -71,14 +71,15 @@ Analyzed Liverpool FC ticket usage and forwarding patterns, compared forecasting
 </tr>
 </table>
 
-## Skills
+## Research interests & focus
 
-- Python, SQL & statistical analysis
 - Machine learning & deep learning
 - Applied AI & natural language processing
+- AI research & experimentation
+- Recommendation systems & personalization
+- Agentic AI
 - Computer vision
-- Experimentation & model evaluation
-- Data engineering & visualization
+- Model evaluation & data storytelling
 
 **More projects:** [SmartChurn](https://github.com/Thizisfranklin/SmartChurn) · [DiabetesWatch](https://github.com/Thizisfranklin/DiabetesWatch) · [HousePrice Evaluator](https://github.com/Thizisfranklin/HousePrice-Evaluator) · [FarmGuard](https://github.com/Thizisfranklin/FarmGuard--Mushroom--Safety-Classifier)
 
