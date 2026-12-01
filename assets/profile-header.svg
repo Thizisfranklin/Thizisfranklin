@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 248" role="img" aria-labelledby="title desc">
+<title id="title">Franklin — Machine learning, data science and applied AI</title>
+<desc id="desc">A dark navy and teal editorial header with an abstract connected learning system.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1324"/><stop offset="1" stop-color="#102c3b"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#39d9cb" stop-opacity=".17"/><stop offset="1" stop-color="#39d9cb" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7abfc6" stroke-opacity=".065"/></pattern>
+ <clipPath id="clip"><rect width="960" height="248" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="960" height="248" fill="url(#bg)"/>
+<rect width="960" height="248" fill="url(#grid)"/>
+<ellipse cx="766" cy="125" rx="300" ry="200" fill="url(#glow)"/>
+<path d="M0 239H960" stroke="#43c5bb" stroke-opacity=".65" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <circle cx="48" cy="39" r="4" fill="#56e2ca"/>
+ <text x="61" y="43" font-size="11" fill="#a6c3cf" font-weight="bold" letter-spacing="2">PERSONAL WORKSPACE</text>
+ <text x="45" y="104" fill="#f1f8fb" font-size="47" font-weight="bold" letter-spacing="-1.4">Hi, I'm Franklin.</text>
+ <text x="48" y="143" fill="#78e3d2" font-size="21" font-weight="bold">Machine Learning · Data Science · Applied AI</text>
+ <text x="48" y="178" fill="#b4c9d4" font-size="16">Understanding how intelligent systems learn,</text>
+ <text x="48" y="199" fill="#b4c9d4" font-size="16">adapt and solve real problems.</text>
+ <g transform="translate(645 29)">
+   <circle cx="125" cy="94" r="83" stroke="#4b9ca7" stroke-opacity=".22" stroke-dasharray="3 7" fill="none"/>
+   <circle cx="125" cy="94" r="58" stroke="#4b9ca7" stroke-opacity=".23" fill="none"/>
+   <g stroke="#4cc9c0" stroke-opacity=".45" stroke-width="1.5" fill="none"><path d="M125 94 62 43 24 94 62 145 125 94 188 43 226 94 188 145 125 94"/><path d="M62 43V145M188 43V145M62 43H188M62 145H188M24 94H226"/></g>
+   <g fill="#173848" stroke="#69c6c5" stroke-width="1.5"><circle cx="62" cy="43" r="7"/><circle cx="24" cy="94" r="6"/><circle cx="62" cy="145" r="7"/><circle cx="188" cy="43" r="7"/><circle cx="226" cy="94" r="6"/><circle cx="188" cy="145" r="7"/></g>
+   <circle cx="125" cy="94" r="24" fill="#153e49" stroke="#6ee7d6" stroke-width="1.5"/><circle cx="125" cy="94" r="8" fill="#6ee7d6"/>
+   <text x="125" y="203" text-anchor="middle" font-size="10" letter-spacing="3" fill="#a6c3cf">LEARN / ADAPT / BUILD</text>
+ </g>
+</g>
+</g>
+</svg>
