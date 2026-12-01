@@ -11,11 +11,11 @@
 
 ## 01 / About
 
-I'm a Data Science student at UT Arlington (May 2027), working toward a career in machine learning and applied AI.
+I'm a Data Science student at UT Arlington (May 2027), drawn to the intersection of machine learning, AI research and the engineering that makes intelligent systems work at scale.
 
-I'm interested in understanding why models work, where they fail, and how to build intelligent systems that remain useful beyond the notebook. My long-term goal is to contribute to the advancement of machine learning and AI.
+I want to understand the entire journey: from the mathematics behind a model to the infrastructure that trains, deploys and serves it. My long-term ambition is to contribute to AI research while building systems that solve meaningful, complex problems.
 
-**Open to entry-level opportunities in data science, ML and applied AI.**
+**Open to entry-level opportunities in data science, machine learning and applied AI.**
 
 <h2 id="focus">02 / Focus</h2>
 
@@ -25,12 +25,28 @@ I'm interested in understanding why models work, where they fail, and how to bui
 
 **01 — Machine learning & AI research**
 
-Deep learning, experimentation and model evaluation.
+Learning algorithms, deep learning, experimentation and model behavior.
 
 </td>
 <td width="50%" valign="top">
 
-**02 — Recommendation systems**
+**02 — ML systems & accelerated computing**
+
+Exploring GPUs, parallel computing and distributed training.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**03 — Production ML engineering**
+
+Model serving, scalable infrastructure, reliability and performance.
+
+</td>
+<td valign="top">
+
+**04 — Recommendation systems**
 
 Personalization, ranking and evolving user preferences.
 
@@ -39,22 +55,22 @@ Personalization, ranking and evolving user preferences.
 <tr>
 <td valign="top">
 
-**03 — Applied AI**
+**05 — Applied & agentic AI**
 
-Agentic systems, NLP and intelligent applications.
+Language models, NLP and intelligent agents.
 
 </td>
 <td valign="top">
 
-**04 — Computer vision**
+**06 — Computer vision**
 
-Visual recognition, representation learning and assistive applications.
+Visual recognition and representation learning.
 
 </td>
 </tr>
 </table>
 
-**Across all four:** data storytelling, reproducible experiments and practical impact.
+**Across all six:** rigorous evaluation, data storytelling and solving real problems.
 
 <h2 id="selected-work">03 / Selected work</h2>
 
