@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/workspace-v2.svg" alt="Hi, I'm Franklin. Machine learning, AI research and ML systems. Data Science at UT Arlington, 2027." width="100%">
+  <img src="./assets/workspace-v2.svg" alt="Franklin — Product analytics, data science and machine learning. UT Arlington, 2027." width="100%">
 </p>
 
 <p align="center">
@@ -14,26 +14,30 @@
 
 ### A little about me
 
-I'm a Data Science student at UT Arlington, graduating in May 2027. I'm curious about how intelligence emerges from data, why models behave the way they do, and how we can engineer them to work at scale.
+I'm a Data Science student at UT Arlington, graduating in May 2027. I'm interested in how people interact with products, how we measure what works, and how data can guide better decisions.
 
-My direction is **AI research and machine learning systems** — from the mathematics of learning to the GPUs, distributed computing and production infrastructure behind it. I'm working toward contributing to the field, one experiment and one system at a time.
+My focus is **product analytics, experimentation and applied data science**. My experience spans sponsorship analytics, document intelligence and user survey analysis. I'm also exploring how machine learning and AI can make products more useful, personalized and reliable.
 
-<sub>Open to entry-level opportunities in data science, machine learning and applied AI.</sub>
+**Open to entry-level opportunities in product analytics, data analytics and data science.**
 
 ## Focus
 
-<p align="center"><img src="./assets/ml-lifecycle.svg" width="100%" alt="Understand models and theory; train with GPUs and distributed ML; serve reliable systems; evaluate evidence and impact."></p>
+<p align="center"><img src="./assets/ml-lifecycle.svg" width="100%" alt="Measure metrics and behavior; diagnose funnels and cohorts; experiment with A/B tests and inference; decide using evidence and impact."></p>
 
-| What I'm exploring | What draws me to it |
+| Primary focus | What I'm developing |
 | :--- | :--- |
-| **Machine learning & AI research** | Deep learning, learning algorithms and model behavior |
-| **ML systems & accelerated computing** | GPUs, parallel computing and distributed training |
-| **Production ML engineering** | Model serving, performance and scalable infrastructure |
-| **Recommendation systems** | Personalization, ranking and evolving preferences |
-| **Applied & agentic AI** | Language models, NLP and intelligent agents |
-| **Computer vision** | Visual recognition and representation learning |
+| **Product analytics** | User behavior, activation, retention, funnels and product metrics |
+| **Experimentation** | A/B testing, causal inference and statistical decision-making |
+| **Applied data science** | Predictive modeling, segmentation and data storytelling |
 
-<sub>Across everything: rigorous experimentation, model evaluation and data storytelling.</sub>
+<details>
+<summary><strong>Beyond analytics / technical interests</strong></summary>
+
+Recommendation systems &amp; personalization · Machine learning &amp; deep learning · Applied &amp; agentic AI · Computer vision · AI research · GPUs, distributed computing and production ML systems.
+
+These are areas I'm actively exploring as I develop toward building and evaluating intelligent products at scale.
+
+</details>
 
 ## Selected work
 
@@ -42,14 +46,24 @@ My direction is **AI research and machine learning systems** — from the mathem
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Thizisfranklin/emnist-letter-recognition"><img src="./assets/project-emnist.svg" width="100%" alt="Handwritten Letter Recognition — 90.29% held-out test accuracy"></a>
+<a href="https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling"><img src="./assets/project-uplift.svg" width="100%" alt="Retail uplift modeling — experimentation"></a>
 
-<strong><a href="https://github.com/Thizisfranklin/emnist-letter-recognition">Handwritten Letter Recognition</a></strong>
+<strong><a href="https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling">Retail Promotion &amp; Uplift</a></strong>
 
-26-class EMNIST recognition. Compared CNN architectures; MobileNetV2 trained from scratch achieved 90.29% held-out accuracy.
+Randomized email campaign analysis across 64,000 customers. Estimated conversion lifts and compared targeting strategies; no clear held-out improvement over random allocation.
 
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue"><img src="./assets/project-anfield.svg" width="100%" alt="Anfield Matchday Intelligence — forecasting"></a>
+
+<strong><a href="https://github.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue">Anfield Matchday Intelligence</a></strong>
+
+Analyzed ticket utilization across 38 home fixtures and compared forecasting methods. <a href="https://thizisfranklin.github.io/Anfield-Stadium-Ticket-Value-Revenue/">Explore the interactive analysis ↗</a>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
 <a href="https://github.com/Thizisfranklin/FraudGraph"><img src="./assets/project-fraudgraph.svg" width="100%" alt="FraudGraph — graph machine learning"></a>
 
 <strong><a href="https://github.com/Thizisfranklin/FraudGraph">FraudGraph</a></strong>
@@ -57,22 +71,12 @@ My direction is **AI research and machine learning systems** — from the mathem
 Studying whether graph structure improves illicit-transaction detection in Bitcoin data over time.
 
 </td>
-</tr>
-<tr>
 <td valign="top">
-<a href="https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling"><img src="./assets/project-uplift.svg" width="100%" alt="Retail uplift modeling — experimentation"></a>
+<a href="https://github.com/Thizisfranklin/emnist-letter-recognition"><img src="./assets/project-emnist.svg" width="100%" alt="Handwritten Letter Recognition — 90.29% held-out test accuracy"></a>
 
-<strong><a href="https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling">Retail Promotion &amp; Uplift</a></strong>
+<strong><a href="https://github.com/Thizisfranklin/emnist-letter-recognition">Handwritten Letter Recognition</a></strong>
 
-Evaluating incremental purchase targeting against random selection. No clear held-out improvement established.
-
-</td>
-<td valign="top">
-<a href="https://github.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue"><img src="./assets/project-anfield.svg" width="100%" alt="Anfield Matchday Intelligence — forecasting"></a>
-
-<strong><a href="https://github.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue">Anfield Matchday Intelligence</a></strong>
-
-Liverpool ticket behavior and forecasting. <a href="https://thizisfranklin.github.io/Anfield-Stadium-Ticket-Value-Revenue/">Explore the interactive analysis ↗</a>
+26-class EMNIST recognition. Compared CNN architectures; MobileNetV2 trained from scratch achieved 90.29% held-out accuracy.
 
 </td>
 </tr>
@@ -84,9 +88,10 @@ Liverpool ticket behavior and forecasting. <a href="https://thizisfranklin.githu
 
 | Organization | Role / Domain |
 | :--- | :--- |
-| **Pfizer** | Applied AI Extern · Document intelligence |
-| **NY Racing Team** | Data Science Extern · Sponsorship analytics |
-| **UT Arlington** | Machine Learning Researcher (Capstone) · Facial expression recognition |
+| **NY Racing Team** | Data Science Extern · Engagement KPIs, sponsorship valuation and decision support |
+| **Pfizer** | Applied AI Extern · Analyst workflows, document intelligence and evaluation |
+| **UT Arlington** | Student Administrative Assistant · SQL, survey analysis and website usability |
+| **UT Arlington** | Academic Capstone · Facial expression recognition |
 
 ## Activity
 
