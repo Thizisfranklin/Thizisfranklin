@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" role="img" aria-labelledby="title desc"><title id="title">Franklin — AI, machine learning and systems</title><desc id="desc">Personal workspace for an aspiring AI researcher and machine learning engineer.</desc><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b2d"/><stop offset="1" stop-color="#09111e"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b2d5ec" stroke-opacity=".06"/></pattern><radialGradient id="halo"><stop stop-color="#55e6cc" stop-opacity=".18"/><stop offset="1" stop-color="#55e6cc" stop-opacity="0"/></radialGradient></defs>
+<style>@keyframes pulse{0%,100%{opacity:.25}50%{opacity:.9}}.pulse{animation:pulse 3.6s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<rect x="1" y="1" width="958" height="348" rx="20" fill="url(#bg)" stroke="#31485a" stroke-width="2"/><rect x="2" y="2" width="956" height="346" rx="19" fill="url(#grid)"/>
+<ellipse cx="768" cy="180" rx="210" ry="158" fill="url(#halo)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="25" y="21" width="910" height="35" rx="9" fill="#192b3b"/><circle cx="43" cy="38.5" r="4" fill="#f58a86"/><circle cx="58" cy="38.5" r="4" fill="#f2c578"/><circle cx="73" cy="38.5" r="4" fill="#55e6cc"/><text x="91" y="43" fill="#a3b9c9" font-size="12">franklin / workspace</text><circle cx="809" cy="38" r="4" fill="#55e6cc" class="pulse"/><text x="821" y="42" font-size="11" font-weight="bold" fill="#b8d8dc">LEARNING MODE</text>
+<text x="44" y="105" font-size="12" font-weight="bold" letter-spacing="2.5" fill="#55e6cc">THE INTELLIGENCE WORKSPACE</text>
+<text x="40" y="171" fill="#f4f9ff" font-size="62" font-weight="bold" letter-spacing="-2.5">Hi, I'm Franklin.</text>
+<text x="44" y="211" font-size="21" font-weight="bold" fill="#c0dbeb">Machine learning / AI research / ML systems</text>
+<text x="44" y="244" font-size="16" fill="#9db5c8">From understanding how models learn to building</text><text x="44" y="265" font-size="16" fill="#9db5c8">the systems that make them useful at scale.</text>
+<rect x="44" y="289" width="157" height="31" rx="7" fill="#183d3d" stroke="#32685e"/><text x="56" y="309" font-size="12" fill="#9aeadb" font-weight="bold">UT ARLINGTON · 2027</text>
+<rect x="211" y="289" width="148" height="31" rx="7" fill="#172b40" stroke="#344c62"/><text x="224" y="309" font-size="12" fill="#bed9ed" font-weight="bold">DATA SCIENCE</text>
+<g transform="translate(649 91)">
+<rect x="0" y="0" width="278" height="229" rx="13" fill="#101d2b" stroke="#344d5c"/><text x="17" y="26" fill="#9db5c8" font-size="10" letter-spacing="2">MODEL → SYSTEM</text>
+<g stroke="#417580" stroke-width="1.4" fill="none"><path d="M44 74L98 56L139 109L98 162L44 144L44 74M98 56L98 162M44 74L139 109M44 144L139 109M139 109L192 70L235 109L192 148L139 109M192 70V148"/></g>
+<g fill="#193b46" stroke="#69bdb8" stroke-width="1.4"><circle cx="44" cy="74" r="8"/><circle cx="44" cy="144" r="8"/><circle cx="98" cy="56" r="8"/><circle cx="98" cy="162" r="8"/><circle cx="192" cy="70" r="8"/><circle cx="192" cy="148" r="8"/><circle cx="235" cy="109" r="8"/></g>
+<circle cx="139" cy="109" r="25" fill="#143c42" stroke="#55e6cc"/><circle cx="139" cy="109" r="9" fill="#55e6cc" class="pulse"/><path d="M17 187H261" stroke="#2b4453"/><text x="17" y="208" fill="#55e6cc" font-size="11">RESEARCH</text><text x="105" y="208" fill="#9db5c8" font-size="11">COMPUTE</text><text x="205" y="208" fill="#9db5c8" font-size="11">SERVE</text>
+</g></g></svg>
