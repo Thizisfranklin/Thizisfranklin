@@ -1,112 +1,31 @@
 <p align="center">
-  <img src="./assets/workspace-v2.svg" alt="Franklin — Product analytics, data science and machine learning. UT Arlington, 2027." width="100%">
+  <img src="./assets/franklin-orbit.gif" width="100%" alt="Hi, I'm Franklin. Product data science and applied AI. My name floats next to an orbit of people, data, products, AI, and a little football.">
 </p>
 
-<p align="center">
-  <a href="#focus"><strong>Focus</strong></a> &nbsp; · &nbsp;
-  <a href="#selected-work"><strong>Project gallery</strong></a> &nbsp; · &nbsp;
-  <a href="#experience"><strong>Experience</strong></a> &nbsp; · &nbsp;
-  <a href="#activity"><strong>Activity</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/franklinmo/"><strong>LinkedIn ↗</strong></a>
-</p>
+I got into computing a few years ago. Back then, I genuinely thought a programming language was something people could speak. Today, I'm drawn to the idea of turning questions about the world into data, experiments, and products that people can actually use.
 
----
+## A project close to my heart
 
-### A little about me
+[**Anfield Matchday Intelligence**](https://github.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue)
 
-I'm a Data Science student at UT Arlington, graduating in May 2027. I'm interested in how people interact with products, how we measure what works, and how data can guide better decisions.
+> Why is it so difficult to get a ticket to Anfield when I can still see empty seats on television?
 
-My focus is **product analytics, experimentation and applied data science**. My experience spans sponsorship analytics, document intelligence and user survey analysis. I'm also exploring how machine learning and AI can make products more useful, personalized and reliable.
+As a lifelong Liverpool supporter, I wanted to explore this question from both the fans' and the club's perspective. I analyzed public ticketing data across 38 home fixtures, investigated unused tickets and forecasting, and experimented with AI-assisted coding to turn my research into an interactive React experience.
 
-**Open to entry-level opportunities in product analytics, data analytics and data science.**
+<a href="https://thizisfranklin.github.io/Anfield-Stadium-Ticket-Value-Revenue/">
+  <img src="https://raw.githubusercontent.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue/main/reports/figures/matchday-desktop.png" width="100%" alt="Anfield Matchday Intelligence interactive ticket utilization analysis">
+</a>
 
-## Focus
+[**Explore the interactive project**](https://thizisfranklin.github.io/Anfield-Stadium-Ticket-Value-Revenue/) · [Research and code](https://github.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue)
 
-<p align="center"><img src="./assets/ml-lifecycle.svg" width="100%" alt="Measure metrics and behavior; diagnose funnels and cohorts; experiment with A/B tests and inference; decide using evidence and impact."></p>
+## Other things I've built
 
-| Primary focus | What I'm developing |
-| :--- | :--- |
-| **Product analytics** | User behavior, activation, retention, funnels and product metrics |
-| **Experimentation** | A/B testing, causal inference and statistical decision-making |
-| **Applied data science** | Predictive modeling, segmentation and data storytelling |
+- [**FraudGraph**](https://github.com/Thizisfranklin/FraudGraph) — Graph-based machine learning research into Bitcoin transactions, with two ways to explore the same findings: an investigator workspace and Neon Ledger City.
+- [**Retail Promotion & Uplift Modeling**](https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling) — Experiments in understanding who really benefits from a promotion.
+- [**Handwritten Letter Recognition**](https://github.com/Thizisfranklin/emnist-letter-recognition) — A collaborative computer vision project translating handwriting into digital text.
 
-<details>
-<summary><strong>Beyond analytics / technical interests</strong></summary>
+## What I'm curious about
 
-Recommendation systems &amp; personalization · Machine learning &amp; deep learning · Applied &amp; agentic AI · Computer vision · AI research · GPUs, distributed computing and production ML systems.
+Product data science is where I want to grow. I'm especially interested in product analytics, applied AI, recommendation systems, agentic AI, reinforcement learning, and human-computer interaction. I want to understand the full data science lifecycle, from asking the right questions to building and evaluating models that make products more useful.
 
-These are areas I'm actively exploring as I develop toward building and evaluating intelligent products at scale.
-
-</details>
-
-## Selected work
-
-<sub>PROJECT GALLERY / SELECT A CARD TO EXPLORE THE CODE</sub>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling"><img src="./assets/project-uplift.svg" width="100%" alt="Retail uplift modeling — experimentation"></a>
-
-<strong><a href="https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling">Retail Promotion &amp; Uplift</a></strong>
-
-Randomized email campaign analysis across 64,000 customers. Estimated conversion lifts and compared targeting strategies; no clear held-out improvement over random allocation.
-
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue"><img src="./assets/project-anfield.svg" width="100%" alt="Anfield Matchday Intelligence — forecasting"></a>
-
-<strong><a href="https://github.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue">Anfield Matchday Intelligence</a></strong>
-
-Analyzed ticket utilization across 38 home fixtures and compared forecasting methods. <a href="https://thizisfranklin.github.io/Anfield-Stadium-Ticket-Value-Revenue/">Explore the interactive analysis ↗</a>
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://github.com/Thizisfranklin/FraudGraph"><img src="./assets/project-fraudgraph.svg" width="100%" alt="FraudGraph — graph machine learning"></a>
-
-<strong><a href="https://github.com/Thizisfranklin/FraudGraph">FraudGraph</a></strong>
-
-Studying whether graph structure improves illicit-transaction detection in Bitcoin data over time.
-
-</td>
-<td valign="top">
-<a href="https://github.com/Thizisfranklin/emnist-letter-recognition"><img src="./assets/project-emnist.svg" width="100%" alt="Handwritten Letter Recognition — 90.29% held-out test accuracy"></a>
-
-<strong><a href="https://github.com/Thizisfranklin/emnist-letter-recognition">Handwritten Letter Recognition</a></strong>
-
-26-class EMNIST recognition. Compared CNN architectures; MobileNetV2 trained from scratch achieved 90.29% held-out accuracy.
-
-</td>
-</tr>
-</table>
-
-<p align="right"><a href="https://github.com/Thizisfranklin?tab=repositories">Browse all public projects ↗</a></p>
-
-## Experience
-
-| Organization | Role / Domain |
-| :--- | :--- |
-| **NY Racing Team** | Data Science Extern · Engagement KPIs, sponsorship valuation and decision support |
-| **Pfizer** | Applied AI Extern · Analyst workflows, document intelligence and evaluation |
-| **UT Arlington** | Student Administrative Assistant · SQL, survey analysis and website usability |
-| **UT Arlington** | Academic Capstone · Facial expression recognition |
-
-## Activity
-
-<p align="center"><a href="https://github.com/Thizisfranklin#contribution-activity"><img src="https://ghchart.rshah.org/35C8BF/Thizisfranklin" alt="Public GitHub contribution calendar" width="100%"></a></p>
-
-<details>
-<summary><strong>Off the clock · Liverpool FC ⚽</strong></summary>
-
-Football is my favorite break from debugging.
-
-<p align="center"><a href="https://media.tenor.com/mvDc91CqXNQAAAPo/mo-salah-lisandro-martinez.mp4"><img src="https://media1.tenor.com/m/mvDc91CqXNQAAAAC/mo-salah-lisandro-martinez.gif" width="300" alt="Liverpool football highlight"></a></p>
-
-<sub>GIF credit: <a href="https://tenor.com/view/mo-salah-lisandro-martinez-dribble-dribbling-liverpool-gif-11164666431019834580">eyeoftigers / Tenor</a></sub>
-</details>
-
----
-
-<p align="center"><strong>Always learning. Always questioning. Always building.</strong><br><sub><a href="https://www.linkedin.com/in/franklinmo/">Let's connect ↗</a></sub></p>
+If you'd like to talk data, AI, products, or football, [say hi](https://www.linkedin.com/in/franklinmo/).
