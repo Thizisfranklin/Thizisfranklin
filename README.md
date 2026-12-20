@@ -8,7 +8,7 @@ I got into computing a few years ago. Back then, I genuinely thought a programmi
 
 [**Anfield Matchday Intelligence**](https://github.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue)
 
-> Why is it so difficult to get a ticket to Anfield when I can still see empty seats on television?
+> Why is it so difficult to get a ticket to Anfield Stadium when I can still see empty seats on television?
 
 As a lifelong Liverpool supporter, I wanted to explore this question from both the fans' and the club's perspective. I analyzed public ticketing data across 38 home fixtures, investigated unused tickets and forecasting, and experimented with AI-assisted coding to turn my research into an interactive React experience.
 
