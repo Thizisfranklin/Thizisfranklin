@@ -21,7 +21,7 @@ As a lifelong Liverpool supporter, I wanted to explore this question from both t
 ## Other things I've built
 
 - [**FraudGraph**](https://github.com/Thizisfranklin/FraudGraph) — Graph-based machine learning research into Bitcoin transactions, with two ways to explore the same findings: an investigator workspace and Neon Ledger City.
-- [**Retail Intelligence Studio**](https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling) — A randomized email experiment with 64,000 customers, turned into an interactive React experience to explore who benefits from a promotion, whether targeted campaigns outperform random targeting, and what the results mean for a business. [Explore the app source](https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling/tree/main/web).
+- [**The Email Effect**](https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling) — A randomized email experiment with 64,000 customers, turned into an interactive React experience to explore who benefits from a promotion, whether targeted campaigns outperform random targeting, and what the results mean for a business. [Try the live demo](https://thizisfranklin.github.io/Retail-Promotion-Targeting-Uplift-Modeling/).
 - [**Handwritten Letter Recognition**](https://github.com/Thizisfranklin/emnist-letter-recognition) — A collaborative computer vision project translating handwriting into digital text.
 
 ## What I'm curious about
