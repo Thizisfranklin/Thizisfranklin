@@ -20,22 +20,32 @@ As a lifelong Liverpool supporter, I wanted to explore this question from both t
 
 ## Other things I've built
 
+### [FraudGraph](https://github.com/Thizisfranklin/FraudGraph)
+
+Can following the connections between Bitcoin transactions reveal risk that a single transaction cannot? I analyzed over 200,000 historical transactions, compared graph-based machine learning models, and built two interactive experiences for exploring the same research.
+
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Thizisfranklin/FraudGraph">FraudGraph</a></h3>
-<a href="https://thizisfranklin.github.io/FraudGraph/investigator/"><img src="https://raw.githubusercontent.com/Thizisfranklin/FraudGraph/main/reports/figures/case_graph_uplift.png" width="100%" alt="FraudGraph research visualization showing the network context of a Bitcoin transaction"></a>
-<p>Can following the connections between Bitcoin transactions reveal risk that a single transaction cannot? I analyzed over 200,000 historical transactions, compared graph-based machine learning models, and built two interactive experiences for exploring the findings.</p>
-<p><a href="https://thizisfranklin.github.io/FraudGraph/investigator/"><strong>Open Investigator</strong></a> · <a href="https://thizisfranklin.github.io/FraudGraph/"><strong>Explore Neon Ledger City</strong></a> · <a href="https://github.com/Thizisfranklin/FraudGraph">Research &amp; code</a></p>
+<a href="https://thizisfranklin.github.io/FraudGraph/investigator/"><img src="./assets/fraudgraph-investigator.jpg" width="100%" alt="Actual FraudGraph Investigator website showing transaction review and model scores"></a>
+<p><a href="https://thizisfranklin.github.io/FraudGraph/investigator/"><strong>FraudGraph Investigator</strong></a><br>Review historical cases, network connections, and model evidence in an analyst workspace.</p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling">Send or Skip?</a></h3>
-<a href="https://thizisfranklin.github.io/Retail-Promotion-Targeting-Uplift-Modeling/"><img src="https://raw.githubusercontent.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling/main/assets/campaign-chart.svg" width="100%" alt="Purchase rates for customers receiving men's merchandise email, women's merchandise email, or no email"></a>
-<p>Does a promotional email make someone purchase, or would they have bought anyway? I explored a randomized experiment with 64,000 customers and tested whether machine learning could improve campaign targeting. Both emails increased purchases on average, but the model did not reliably beat random selection.</p>
-<p><a href="https://thizisfranklin.github.io/Retail-Promotion-Targeting-Uplift-Modeling/"><strong>Try the interactive experience</strong></a> · <a href="https://retail-promotion-targeting-uplift-modeling-jdjd8epuvzztn6kxjpe.streamlit.app/">Analytical dashboard</a> · <a href="https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling">Research &amp; code</a></p>
+<a href="https://thizisfranklin.github.io/FraudGraph/"><img src="./assets/fraudgraph-neon-ledger.jpg" width="100%" alt="Actual FraudGraph Neon Ledger City website, with its cinematic interactive research story"></a>
+<p><a href="https://thizisfranklin.github.io/FraudGraph/"><strong>Neon Ledger City</strong></a><br>Explore the same findings through a cinematic interactive story.</p>
 </td>
 </tr>
 </table>
+
+[Research & code](https://github.com/Thizisfranklin/FraudGraph)
+
+### [Send or Skip?](https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling)
+
+Does a promotional email make someone purchase, or would they have bought anyway? I explored a randomized experiment with 64,000 customers and tested whether machine learning could improve campaign targeting. Both emails increased purchases on average, but the model did not reliably beat random selection.
+
+<a href="https://thizisfranklin.github.io/Retail-Promotion-Targeting-Uplift-Modeling/"><img src="./assets/send-or-skip-website.jpg" width="100%" alt="Actual Send or Skip React website comparing men's email, women's email, and no email"></a>
+
+[**Try the interactive experience**](https://thizisfranklin.github.io/Retail-Promotion-Targeting-Uplift-Modeling/) · [Analytical dashboard](https://retail-promotion-targeting-uplift-modeling-jdjd8epuvzztn6kxjpe.streamlit.app/) · [Research & code](https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling)
 
 ### [Handwritten Letter Recognition](https://github.com/Thizisfranklin/emnist-letter-recognition)
 
