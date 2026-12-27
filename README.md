@@ -17,14 +17,25 @@ A few years ago, I genuinely thought programming languages were languages people
 
 ## Technical Toolkit
 
-**Programming:** Python, R, SQL, JavaScript  
-**Data Science & ML:** Pandas, NumPy, Scikit-learn, PyTorch, PySpark  
-**Analytics:** Statistical inference, experimentation, predictive modeling, data visualization  
-**Development & Infrastructure:** React, Azure, Git, Jupyter
+**Programming:** Python, R, SQL
 
-## Currently Exploring
+**Data Analysis & Visualization:** pandas, NumPy, Tableau, Microsoft Excel, Jupyter
 
-Recommendation systems and personalization · Agentic AI and applied AI · Reinforcement learning · Product experimentation and causal inference · Quantitative research and alternative data
+**Statistics & Product Analytics:** Statistical inference, experimentation, predictive modeling, forecasting, product analytics
+
+**Machine Learning & Deep Learning:** scikit-learn, PyTorch, computer vision, image processing, natural language processing (NLP), model evaluation
+
+**Data Engineering & Cloud:** Apache Spark (PySpark), Databricks, Snowflake, Microsoft Azure
+
+**Development Workflow:** Git, AI-assisted coding and interactive prototyping with Claude
+
+## Currently Learning & Exploring
+
+**AI Engineering:** LangChain, LangGraph, LangSmith, Model Context Protocol (MCP)
+
+**Development & Deployment:** Unix/Linux shell fundamentals, Docker, YAML, GitHub Actions, continuous integration and delivery/deployment (CI/CD)
+
+**Research Interests:** Recommendation systems and personalization · Agentic AI and applied AI · Reinforcement learning · Product experimentation and causal inference · Quantitative research and alternative data
 
 ## Learning in Public
 
