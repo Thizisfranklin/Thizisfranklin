@@ -36,7 +36,16 @@ Recommendation systems and personalization · Agentic AI and applied AI · Reinf
   <img src="https://raw.githubusercontent.com/Thizisfranklin/Thizisfranklin/pond-art/assets/learning-pond.gif" width="480" alt="Two pixel-art fish swim in a quiet pond; one jumps above the water. A 14-day strip reflects public Data Science Lab repository activity." />
 </p>
 
-Each tile represents a day of repository activity over the past 14 UTC days. Progress is about genuine learning, not just keeping a streak alive. [Artist's code](./scripts/learning_pond.py) · Inspired by [Git Koi](https://github.com/yalongwastaken/git-koi), created by [Anthony Yalong](https://github.com/yalongwastaken).
+Each tile represents a day of repository activity over the past 14 UTC days. Progress is about genuine learning, not just keeping a streak alive. [Pond renderer source](./scripts/learning_pond.py) · Inspired by [Git Koi](https://github.com/yalongwastaken/git-koi), created by [Anthony Yalong](https://github.com/yalongwastaken).
+
+<details>
+  <summary><strong>Meet my Git Koi</strong> — a fish shaped by my public GitHub activity</summary>
+  <br />
+  <img src="https://raw.githubusercontent.com/Thizisfranklin/Thizisfranklin/pond-art/assets/git-koi.gif" width="256" alt="My Git Koi, generated from my public GitHub activity" />
+  <p>Generated using <a href="https://github.com/yalongwastaken/git-koi">Git Koi</a> by Anthony Yalong.</p>
+</details>
+
+The animations refresh once daily on a dedicated art branch, separate from my personal learning commits.
 
 Outside of data science, I'm a lifelong Liverpool supporter.
 
