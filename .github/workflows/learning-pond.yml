@@ -1,0 +1,102 @@
+name: Refresh Learning Pond
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 1 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/learning-pond.yml"
+      - "scripts/learning_pond.py"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: learning-pond-art
+  cancel-in-progress: false
+
+jobs:
+  pond:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Render original Learning Pond
+        run: |
+          python3 -m venv .pond-venv
+          .pond-venv/bin/pip install Pillow==12.0.0
+          .pond-venv/bin/python scripts/learning_pond.py --repo Thizisfranklin/DataScience_Lab --output generated/learning-pond.gif
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: learning-pond
+          path: generated/learning-pond.gif
+          if-no-files-found: error
+          retention-days: 1
+  koi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Anthony Yalong's Git Koi, v1.1.1 pinned to its full commit SHA.
+      # This independent job has a read-only built-in token.
+      - uses: yalongwastaken/git-koi@82da0b7a5264df01db40e462073ab09d1b254575
+        with:
+          login: Thizisfranklin
+          body: asagi
+          size: 512x256
+          scale: "1"
+          output-dir: koi-output
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: git-koi
+          path: koi-output/koi.gif
+          if-no-files-found: error
+          retention-days: 1
+  publish:
+    needs: [pond, koi]
+    if: ${{ always() && (needs.pond.result == 'success' || needs.koi.result == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: pond-art
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        if: ${{ needs.pond.result == 'success' }}
+        with:
+          name: learning-pond
+          path: /tmp/learning-pond
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        if: ${{ needs.koi.result == 'success' }}
+        with:
+          name: git-koi
+          path: /tmp/git-koi
+      - name: Publish images on the dedicated art branch
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          for source, target in [
+              (Path('/tmp/learning-pond/learning-pond.gif'), Path('assets/learning-pond.gif')),
+              (Path('/tmp/git-koi/koi.gif'), Path('assets/git-koi.gif')),
+          ]:
+              if source.is_file():
+                  data = source.read_bytes()
+                  if len(data) > 12_000_000 or data[:6] not in (b'GIF87a', b'GIF89a'):
+                      raise ValueError('Invalid generated image: ' + str(source))
+                  target.write_bytes(data)
+          PY
+          git add assets/learning-pond.gif
+          if [ -f assets/git-koi.gif ]; then git add assets/git-koi.gif; fi
+          if git diff --cached --quiet; then
+            echo "Artwork is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh pond artwork"
+          git push origin HEAD:pond-art
