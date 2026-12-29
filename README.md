@@ -6,36 +6,33 @@ I'm a Data Science student at the University of Texas at Arlington, interested i
 
 A few years ago, I genuinely thought programming languages were languages people could speak. Today, I'm exploring how data, experiments, and intelligent systems can solve meaningful problems and create better products.
 
+## Interests
+
+I like digging into how products work, especially when the numbers tell an unexpected story. If more people use a feature, what changed for them? Did it solve their problem? Was it worth building for the business?
+
+I’m drawn to product experimentation, causal inference, personalization, and applied AI. I’m also interested in quantitative research and alternative data, and I’ll happily follow a good question into a field I know little about.
+
 ## Selected Projects
 
 | Project | Focus |
 | --- | --- |
-| [Anfield Matchday Intelligence](https://github.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue) · [Demo](https://thizisfranklin.github.io/Anfield-Stadium-Ticket-Value-Revenue/) | Football analytics, forecasting, and ticket utilization across 38 home fixtures. |
-| [FraudGraph](https://github.com/Thizisfranklin/FraudGraph) · [Investigator](https://thizisfranklin.github.io/FraudGraph/investigator/) · [Story](https://thizisfranklin.github.io/FraudGraph/) | Graph-based machine learning and interactive fraud investigation using over 200,000 historical transactions. |
-| [Send or Skip?](https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling) · [Demo](https://thizisfranklin.github.io/Retail-Promotion-Targeting-Uplift-Modeling/) · [Dashboard](https://retail-promotion-targeting-uplift-modeling-jdjd8epuvzztn6kxjpe.streamlit.app/) | Experimentation and uplift modeling across 64,000 customers; the model did not reliably outperform random targeting. |
-| [Handwritten Letter Recognition](https://github.com/Thizisfranklin/emnist-letter-recognition) | Collaborative computer vision and deep learning research, achieving 90.29% held-out test accuracy. |
+| [OutcomeBench](https://github.com/Thizisfranklin/OUTCOMEBENCH) · [App](https://outcomebench.onrender.com/) · [Paper](https://github.com/Thizisfranklin/OUTCOMEBENCH/blob/main/docs/OutcomeBench-V2.pdf) | Does AI support save staff time once you count the work of correcting mistakes? I compared four models on 60 simulated payment cases. |
+| [Anfield Matchday Intelligence](https://github.com/Thizisfranklin/Anfield-Stadium-Ticket-Value-Revenue) · [Demo](https://thizisfranklin.github.io/Anfield-Stadium-Ticket-Value-Revenue/) | How many tickets went unused across 38 home matches, and what could that mean for attendance and revenue? |
+| [FraudGraph](https://github.com/Thizisfranklin/FraudGraph) · [Investigator](https://thizisfranklin.github.io/FraudGraph/investigator/) · [Story](https://thizisfranklin.github.io/FraudGraph/) | How can an investigator trace connections among more than 200,000 transactions to spot suspicious activity? |
+| [Send or Skip?](https://github.com/Thizisfranklin/Retail-Promotion-Targeting-Uplift-Modeling) · [Demo](https://thizisfranklin.github.io/Retail-Promotion-Targeting-Uplift-Modeling/) · [Dashboard](https://retail-promotion-targeting-uplift-modeling-jdjd8epuvzztn6kxjpe.streamlit.app/) | Who buys because of a promotion? In a study of 64,000 customers, the model couldn’t reliably beat random targeting. |
+| [Handwritten Letter Recognition](https://github.com/Thizisfranklin/emnist-letter-recognition) | How accurately can a model read handwritten letters? Our team reached 90.29% accuracy on the held-out test set. |
 
 ## Technical Toolkit
 
-**Programming:** Python, R, SQL
-
-**Data Analysis & Visualization:** pandas, NumPy, Tableau, Microsoft Excel, Jupyter
-
-**Statistics & Product Analytics:** Statistical inference, experimentation, predictive modeling, forecasting, product analytics
-
-**Machine Learning & Deep Learning:** scikit-learn, PyTorch, computer vision, image processing, natural language processing (NLP), model evaluation
-
-**Data Engineering & Cloud:** Apache Spark (PySpark), Databricks, Snowflake, Microsoft Azure
-
-**Development Workflow:** Git, AI-assisted coding and interactive prototyping with Claude
-
-## Currently Learning & Exploring
-
-**AI Engineering:** LangChain, LangGraph, LangSmith, Model Context Protocol (MCP)
-
-**Development & Deployment:** Unix/Linux shell fundamentals, Docker, YAML, GitHub Actions, continuous integration and delivery/deployment (CI/CD)
-
-**Research Interests:** Recommendation systems and personalization · Agentic AI and applied AI · Reinforcement learning · Product experimentation and causal inference · Quantitative research and alternative data
+| Area | Tools and methods |
+| --- | --- |
+| Programming | Python, R, SQL |
+| Analysis and visualization | pandas, NumPy, Tableau, Excel, Jupyter |
+| Statistics and product analytics | Statistical inference, experimentation, uplift modeling, forecasting |
+| Machine learning | scikit-learn, PyTorch, XGBoost, computer vision, NLP, retrieval-augmented generation, MLflow |
+| Data platforms | PySpark, Databricks, Snowflake, Microsoft Azure |
+| Building and shipping | Git, FastAPI, Docker, GitHub Actions, Render |
+| Exploring | LangChain, LangGraph, LangSmith, MCP, Linux shell, YAML |
 
 ## Learning in Public
 
