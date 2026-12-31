@@ -34,7 +34,7 @@ I’m drawn to product experimentation, causal inference, personalization, and a
 | Building and shipping | Git, FastAPI, Docker, GitHub Actions, Render |
 | Exploring | LangChain, LangGraph, LangSmith, MCP, Linux shell, YAML |
 
-## Learning in Public
+## Learning
 
 [**Data Science Lab**](https://github.com/Thizisfranklin/DataScience_Lab) — documenting my learning, experiments, and implementations as I strengthen my technical foundations and explore new ideas.
 
